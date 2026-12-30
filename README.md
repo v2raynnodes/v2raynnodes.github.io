@@ -7,12 +7,12 @@
 
 ### 免费Clash节点订阅链接
 
-- https://node.freeclashnode.com/uploads/2026/12/30-20261230.yaml
+- https://node.freeclashnode.com/uploads/2026/12/0-20261230.yaml
 
  
 ### 免费V2ray节点订阅链接
 
-- https://node.freeclashnode.com/uploads/2026/12/30-20261230.txt
+- https://node.freeclashnode.com/uploads/2026/12/0-20261230.txt
 
 ### 免费Sing-box节点订阅链接
 
